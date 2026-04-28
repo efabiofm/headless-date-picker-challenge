@@ -1,0 +1,38 @@
+:root {
+  /* Main colors */
+  --dp-primary: #3b82f6;
+  --dp-primary-hover: #2563eb;
+  --dp-primary-text: #ffffff;
+
+  /* Background */
+  --dp-bg: #ffffff;
+  --dp-border: #e2e8f0;
+  --dp-border-radius: 8px;
+  --dp-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+
+  /* Text */
+  --dp-text: #1e293b;
+  --dp-text-muted: #94a3b8;
+
+  /* Days */
+  --dp-day-radius: 50%;
+  --dp-day-hover-bg: #f1f5f9;
+  --dp-today-border: #3b82f6;
+  --dp-selected-bg: var(--dp-primary);
+  --dp-selected-text: var(--dp-primary-text);
+
+  /* Input */
+  --dp-input-height: 40px;
+  --dp-input-border: var(--dp-border);
+  --dp-input-radius: var(--dp-border-radius);
+  --dp-input-padding: 0 12px;
+
+  /* Typography */
+  --dp-font-size-sm: 0.75rem;
+  --dp-font-size-md: 0.875rem;
+  --dp-font-size-lg: 1rem;
+
+  /* Popover */
+  --dp-popover-width: 300px;
+  --dp-popover-padding: 12px;
+}
